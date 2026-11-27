@@ -1,6 +1,6 @@
 const SIGNED_IN_KEY = "netflixCloneSignedIn";
 const ACTIVE_PROFILE_KEY = "netflixCloneActiveProfile";
-const DEMO_VIDEO_URL = "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4";
+const STREAM_VIDEO_URL = "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4";
 
 const trendingMovies = [
   {
@@ -10,7 +10,7 @@ const trendingMovies = [
     description: "A bold reality showdown with high-stakes drama, fast twists, and a headline-making host.",
     image: "img/tab-content-2-1.png",
     tint: "linear-gradient(180deg, rgba(108, 0, 18, 0.08), rgba(108, 0, 18, 0.65))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   },
   {
     id: "summerslam",
@@ -19,7 +19,7 @@ const trendingMovies = [
     description: "A massive stadium event packed with face-offs, entrances, and championship moments.",
     image: "img/background.jpg",
     tint: "linear-gradient(180deg, rgba(28, 12, 0, 0.08), rgba(28, 12, 0, 0.65))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   },
   {
     id: "musafir-cafe",
@@ -28,7 +28,7 @@ const trendingMovies = [
     description: "A warm travel romance about friendships, family ties, and finding home on the road.",
     image: "img/tab-content-2-2.png",
     tint: "linear-gradient(180deg, rgba(71, 40, 0, 0.08), rgba(71, 40, 0, 0.58))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   },
   {
     id: "ikka",
@@ -37,7 +37,7 @@ const trendingMovies = [
     description: "A layered legal thriller where every statement shifts the case in a new direction.",
     image: "img/tab-content-2-3.png",
     tint: "linear-gradient(180deg, rgba(30, 22, 8, 0.08), rgba(30, 22, 8, 0.7))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   },
   {
     id: "peddi",
@@ -46,7 +46,7 @@ const trendingMovies = [
     description: "A high-energy rural action story driven by rebellion, swagger, and a huge crowd pull.",
     image: "img/background.jpg",
     tint: "linear-gradient(180deg, rgba(94, 42, 0, 0.08), rgba(94, 42, 0, 0.58))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   },
   {
     id: "veerangana",
@@ -55,7 +55,7 @@ const trendingMovies = [
     description: "A sharp-edged thriller led by a fearless central character and a dangerous chase.",
     image: "img/tab-content-2-1.png",
     tint: "linear-gradient(180deg, rgba(91, 0, 0, 0.08), rgba(91, 0, 0, 0.62))",
-    video: DEMO_VIDEO_URL
+    video: STREAM_VIDEO_URL
   }
 ];
 
@@ -272,7 +272,7 @@ function handleSignin(event) {
   syncAuthUi();
 
   if (signinStatus) {
-    signinStatus.textContent = "Entering Demo Mode...";
+    signinStatus.textContent = "Signing in...";
   }
 
   setTimeout(() => {
